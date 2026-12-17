@@ -1,11 +1,11 @@
 <a href="https://wxl0304.github.io/ai-skills-hub/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Isaac AI Lab. Turning Ideas Into Intelligent Systems. AI Automation, Business Intelligence, Project Management, and Applied AI Research.">
+    <img src="assets/banner-light.svg" width="100%" alt="XLWave Labs. Turning Ideas Into Intelligent Systems. AI Automation, Business Intelligence, Project Management, and Applied AI Research.">
   </picture>
 </a>
 
-I am Isaac Wang. I turn recurring work in meetings, publishing, video and research into AI workflows, then test what they can and cannot do. Most of them run on a local computer, so private material stays there.
+XLWave Labs is a one-person AI lab. I turn recurring work in meetings, publishing, video and research into AI workflows, then test what they can and cannot do. Most of them run on a local computer, so private material stays there.
 
 **[Dashboard](https://wxl0304.github.io/ai-skills-hub/)** · **[Website](https://wxl0304.github.io/)** · **[39-second demo](https://wxl0304.github.io/ai-skills-hub/projects/#tour)**
 
@@ -19,6 +19,10 @@ I am Isaac Wang. I turn recurring work in meetings, publishing, video and resear
 <tr>
 <td width="50%"><a href="https://wxl0304.github.io/ai-skills-hub/projects/animated-explainer-video/"><img src="assets/animated-explainer-video.png" alt="Animated explainer video, with a scene from the demo"></a><br><a href="https://wxl0304.github.io/ai-skills-hub/projects/animated-explainer-video/">Case study</a> · <a href="https://github.com/WXL0304/ai-explainer-studio">Code</a> · <a href="https://wxl0304.github.io/demos/explainer.html">Live demo</a></td>
 <td width="50%"><a href="https://wxl0304.github.io/ai-skills-hub/projects/skills-hub-maintenance/"><img src="assets/skills-hub-maintenance.png" alt="Skills hub maintenance, with the results of its checks"></a><br><a href="https://wxl0304.github.io/ai-skills-hub/projects/skills-hub-maintenance/">Case study</a> · <a href="https://github.com/WXL0304/ai-skills-hub">Code</a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://wxl0304.github.io/ai-skills-hub/projects/3d-host-explainer-video/"><img src="assets/3d-host-explainer-video.png" alt="3D host explainer video, with the owl at a news desk"></a><br><a href="https://wxl0304.github.io/ai-skills-hub/projects/3d-host-explainer-video/">Case study</a></td>
+<td width="50%"><a href="https://wxl0304.github.io/ai-skills-hub/projects/3d-character-creation/"><img src="assets/3d-character-creation.png" alt="3D character creation, with the finished owl"></a><br><a href="https://wxl0304.github.io/ai-skills-hub/projects/3d-character-creation/">Case study</a></td>
 </tr>
 </table>
 
@@ -34,7 +38,7 @@ Original Claude skills: [KDP quality control](https://wxl0304.github.io/ai-skill
 
 ## Core capabilities
 
-- **AI automation:** scripts, models and human approval in one process. Four working projects.
+- **AI automation:** scripts, models and human approval in one process. Six projects.
 - **Project management:** risk registers and action tracking, with checks for missing owners and dates.
 - **Business intelligence:** early stage. Small test sets that show whether a tool is good enough to use.
 - **Applied AI research:** sourced notes on carbon markets, and experiments others can repeat.
