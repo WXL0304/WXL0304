@@ -27,7 +27,7 @@ I am Isaac Wang. I turn recurring work in meetings, publishing, video and resear
 <!-- stats starts -->
 | Skills tracked | Built here | Official or third-party | Verified by a real run | Active workflows |
 |:---:|:---:|:---:|:---:|:---:|
-| **38** | **6** | **32** | **4** | **4** |
+| **38** | **6** | **32** | **4** | **6** |
 <!-- stats ends -->
 
 Original Claude skills: [KDP quality control](https://wxl0304.github.io/ai-skills-hub/skills/#skill-kdp-quality-control), [meeting intelligence](https://wxl0304.github.io/ai-skills-hub/skills/#skill-meeting-intelligence), [project risk audit](https://wxl0304.github.io/ai-skills-hub/skills/#skill-project-risk-audit) and [carbon market research](https://wxl0304.github.io/ai-skills-hub/skills/#skill-carbon-market-research). Each has instructions, tests and a worked example.
