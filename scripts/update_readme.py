@@ -9,7 +9,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-HUB = "https://wxl0304.github.io/ai-skills-hub"
+HUB = "https://wxl0304.github.io"
 REPOS = ["ai-skills-hub", "local-meeting-copilot", "ai-publishing-pipeline", "ai-explainer-studio", "applied-ai-research"]
 README = Path(__file__).resolve().parent.parent / "README.md"
 
@@ -29,7 +29,7 @@ def stats(skills, workflows):
             (sum(a["test_status"] == "Verified" for a in s), "Verified by a real run"), (len(workflows), "Active workflows")]
     mine = sum(a["source"] == "Custom" and a["test_status"] == "Verified" for a in s)
     note = (f"\n\n{own} original skills, {mine} of them verified by a real run. The other {len(s) - own} are official or third-party skills I use, not my own work. "
-            "[What \"verified\" means](https://wxl0304.github.io/ai-skills-hub/research/#evaluation).")
+            "[What \"verified\" means](https://wxl0304.github.io/research/#evaluation).")
     return "| " + " | ".join(t for _, t in rows) + " |\n|" + ":---:|" * len(rows) + "\n| " + " | ".join(f"**{n}**" for n, _ in rows) + " |" + note
 
 
