@@ -1,7 +1,7 @@
 <a href="https://wxl0304.github.io/ai-skills-hub/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="XLWave Labs. Turning Ideas Into Intelligent Systems. AI Automation, Business Intelligence, Project Management, and Applied AI Research.">
+    <img src="assets/banner-light.svg" width="100%" alt="XLWave Labs. Turning Ideas Into Intelligent Systems. AI Automation, Project Management, and Applied AI Research.">
   </picture>
 </a>
 
@@ -32,15 +32,16 @@ XLWave Labs is a one-person AI lab. I turn recurring work in meetings, publishin
 | Skills tracked | Built here | Official or third-party | Verified by a real run | Active workflows |
 |:---:|:---:|:---:|:---:|:---:|
 | **38** | **6** | **32** | **4** | **6** |
+
+6 original skills, 4 of them verified by a real run. The other 32 are official or third-party skills I use, not my own work. [What "verified" means](https://wxl0304.github.io/ai-skills-hub/research/#evaluation).
 <!-- stats ends -->
 
-Original Claude skills: [KDP quality control](https://wxl0304.github.io/ai-skills-hub/skills/#skill-kdp-quality-control), [meeting intelligence](https://wxl0304.github.io/ai-skills-hub/skills/#skill-meeting-intelligence), [project risk audit](https://wxl0304.github.io/ai-skills-hub/skills/#skill-project-risk-audit) and [carbon market research](https://wxl0304.github.io/ai-skills-hub/skills/#skill-carbon-market-research). Each has instructions, tests and a worked example.
+Original Claude skills: [KDP quality control](https://wxl0304.github.io/ai-skills-hub/skills/#skill-kdp-quality-control), [meeting intelligence](https://wxl0304.github.io/ai-skills-hub/skills/#skill-meeting-intelligence), [project risk audit](https://wxl0304.github.io/ai-skills-hub/skills/#skill-project-risk-audit), [carbon market research](https://wxl0304.github.io/ai-skills-hub/skills/#skill-carbon-market-research), [skills hub](https://wxl0304.github.io/ai-skills-hub/skills/#skill-skills-hub) and animation studio, whose source is private. Each public one has instructions, tests and a worked example.
 
 ## Core capabilities
 
 - **AI automation:** scripts, models and human approval in one process. Six projects.
 - **Project management:** risk registers and action tracking, with checks for missing owners and dates.
-- **Business intelligence:** early stage. Small test sets that show whether a tool is good enough to use.
 - **Applied AI research:** sourced notes on carbon markets, and experiments others can repeat.
 
 **Technology:** Python, JavaScript, Claude Code, Ollama, FFmpeg, ReportLab, GitHub Actions
@@ -57,7 +58,7 @@ Original Claude skills: [KDP quality control](https://wxl0304.github.io/ai-skill
 
 ## Research
 
-- [CORSIA: eligible units are far fewer than airlines will need](https://github.com/WXL0304/applied-ai-research/tree/main/notes/corsia-unit-supply)
+- [CORSIA: eligible units are far fewer than airlines will need](https://wxl0304.github.io/carbon/corsia-unit-supply/), 15 December 2026. More in [carbon market notes](https://wxl0304.github.io/carbon/).
 - [Can a simple script catch errors in AI meeting minutes?](https://github.com/WXL0304/applied-ai-research/tree/main/experiments/minutes-checker) It found 5 of 7 kinds.
 
 ## Contact

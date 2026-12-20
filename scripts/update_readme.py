@@ -27,7 +27,10 @@ def stats(skills, workflows):
     own = sum(a["source"] == "Custom" for a in s)
     rows = [(len(s), "Skills tracked"), (own, "Built here"), (len(s) - own, "Official or third-party"),
             (sum(a["test_status"] == "Verified" for a in s), "Verified by a real run"), (len(workflows), "Active workflows")]
-    return "| " + " | ".join(t for _, t in rows) + " |\n|" + ":---:|" * len(rows) + "\n| " + " | ".join(f"**{n}**" for n, _ in rows) + " |"
+    mine = sum(a["source"] == "Custom" and a["test_status"] == "Verified" for a in s)
+    note = (f"\n\n{own} original skills, {mine} of them verified by a real run. The other {len(s) - own} are official or third-party skills I use, not my own work. "
+            "[What \"verified\" means](https://wxl0304.github.io/ai-skills-hub/research/#evaluation).")
+    return "| " + " | ".join(t for _, t in rows) + " |\n|" + ":---:|" * len(rows) + "\n| " + " | ".join(f"**{n}**" for n, _ in rows) + " |" + note
 
 
 def releases(items, known):
