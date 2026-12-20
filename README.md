@@ -7,7 +7,7 @@
 
 XLWave Labs is a one-person AI lab. I turn recurring work in meetings, publishing, video and research into AI workflows, then test what they can and cannot do. Most of them run on a local computer, so private material stays there.
 
-**[Dashboard](https://wxl0304.github.io/ai-skills-hub/)** · **[Website](https://wxl0304.github.io/)** · **[39-second demo](https://wxl0304.github.io/ai-skills-hub/projects/#tour)**
+**[Dashboard](https://wxl0304.github.io/ai-skills-hub/)** · **[Website](https://wxl0304.github.io/)** · **[34-second demo](https://wxl0304.github.io/ai-skills-hub/#tour)**
 
 ## Featured projects
 
