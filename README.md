@@ -31,7 +31,7 @@ XLWave Labs is a one-person AI lab. I turn recurring work in meetings, publishin
 <!-- stats starts -->
 | Skills tracked | Built here | Official or third-party | Verified by a real run | Active workflows |
 |:---:|:---:|:---:|:---:|:---:|
-| **38** | **6** | **32** | **4** | **6** |
+| **38** | **6** | **32** | **4** | **7** |
 
 6 original skills, 4 of them verified by a real run. The other 32 are official or third-party skills I use, not my own work. [What "verified" means](https://wxl0304.github.io/research/#evaluation).
 <!-- stats ends -->
