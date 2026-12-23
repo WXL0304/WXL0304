@@ -31,7 +31,7 @@ XLWave Labs is a one-person AI lab. I turn recurring work in meetings, publishin
 <!-- stats starts -->
 | Skills tracked | Built here | Official or third-party | Verified by a real run | Active workflows |
 |:---:|:---:|:---:|:---:|:---:|
-| **38** | **6** | **32** | **4** | **7** |
+| **38** | **6** | **32** | **4** | **12** |
 
 6 original skills, 4 of them verified by a real run. The other 32 are official or third-party skills I use, not my own work. [What "verified" means](https://wxl0304.github.io/research/#evaluation).
 <!-- stats ends -->
@@ -49,11 +49,11 @@ Original Claude skills: [KDP quality control](https://wxl0304.github.io/skills/#
 ## Recent releases
 
 <!-- releases starts -->
+- [ai-skills-hub v3.1.0](https://github.com/WXL0304/ai-skills-hub/releases/tag/v3.1.0), 2026-12-22
+- [ai-explainer-studio v1.1.0](https://github.com/WXL0304/ai-explainer-studio/releases/tag/v1.1.0), 2026-12-22
 - [ai-skills-hub v3.0.0](https://github.com/WXL0304/ai-skills-hub/releases/tag/v3.0.0), 2026-12-16
 - [applied-ai-research v1.0.0](https://github.com/WXL0304/applied-ai-research/releases/tag/v1.0.0), 2026-12-15
 - [ai-explainer-studio v1.0.0](https://github.com/WXL0304/ai-explainer-studio/releases/tag/v1.0.0), 2026-12-15
-- [ai-publishing-pipeline v1.0.0](https://github.com/WXL0304/ai-publishing-pipeline/releases/tag/v1.0.0), 2026-12-15
-- [local-meeting-copilot v1.0.0](https://github.com/WXL0304/local-meeting-copilot/releases/tag/v1.0.0), 2026-12-15
 <!-- releases ends -->
 
 ## Research
